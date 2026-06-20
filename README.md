@@ -1,4 +1,4 @@
-# Bayesian Networks, Sampling, and Learning — Variant B
+# Bayesian Networks, Sampling, and Learning 
 
 Course project for **Special Topics in Computer Science (Artificial Intelligence)** at the University of New York Tirana.
 
@@ -9,7 +9,7 @@ The project covers four exercises on probabilistic graphical models:
 - **Part 3.** Supervised learning of an annotator-reliability model with maximum likelihood and Laplace smoothing on 100 labelled examples.
 - **Part 4.** Unsupervised learning of the same model with Expectation-Maximization when the true labels are hidden.
 
-The full written report (with derivations, tables, plots, and a terminal-output appendix) lives in `Final_Report_File/report_variant_B.pdf`.
+The full written report (with derivations, tables, plots, and a terminal-output appendix) lives in `Final_Report_File/report_pdf`.
 
 ## Repository layout
 
@@ -24,8 +24,8 @@ sub_B/
 ├── grader_util.py
 ├── util.py
 ├── Final_Report_File/
-│   ├── report_variant_B.pdf
-│   └── report_variant_B.docx
+│   ├── report_.pdf
+│   └── report_.docx
 ├── data/
 │   └── annotations.csv
 └── plots/                     populated by run_report.py
@@ -63,6 +63,6 @@ This prints every numerical result that appears in the report (forward sample, j
 
 The submission passes the local grader at **48 / 48 points**. Part 1 is a manually-graded part (`add_manual_part` in `grader.py`); its answers are in Sections 1a through 1e of the report.
 
-## Variant B notes
+## Notes
 
-Variant B uses a joint-probability-based Gibbs sampler (scoring single-variable proposals with `compute_joint_probability`) rather than the direct CPT lookup approach used in Variant A. Parts 3 and 4 produce the same learned parameters; Part 2 sampling outputs differ because the two implementations draw samples differently under the same seed.
+The project uses a joint-probability-based Gibbs sampler (scoring single-variable proposals with `compute_joint_probability`) rather than the direct CPT lookup approach used in Variant A. Parts 3 and 4 produce the same learned parameters; Part 2 sampling outputs differ because the two implementations draw samples differently under the same seed.
